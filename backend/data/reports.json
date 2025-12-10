@@ -1,0 +1,311 @@
+[
+  {
+    "metadata": {
+      "title": "Encryption Evaluation System - Summary Report",
+      "generatedAt": "2025-12-10T00:27:42.674Z",
+      "reportPeriod": {
+        "start": "2025-12-09T23:06:55.721Z",
+        "end": "2025-12-10T00:25:14.614Z"
+      }
+    },
+    "overview": {
+      "totalTests": 6,
+      "uniqueProtocols": 4,
+      "overallSuccessRate": 100,
+      "dataCollected": "0.00 MB"
+    },
+    "topPerformers": [],
+    "recentActivity": {
+      "last24Hours": {
+        "total": 6,
+        "byType": {
+          "encryption": 5,
+          "performance": 0,
+          "network": 0
+        },
+        "protocols": [
+          "AES-256-GCM",
+          "AES-128-CBC",
+          "AES-256-CBC",
+          "AES-128-GCM"
+        ]
+      },
+      "lastWeek": {
+        "total": 6,
+        "byType": {
+          "encryption": 5,
+          "performance": 0,
+          "network": 0
+        },
+        "protocols": [
+          "AES-256-GCM",
+          "AES-128-CBC",
+          "AES-256-CBC",
+          "AES-128-GCM"
+        ]
+      }
+    },
+    "systemHealth": {
+      "status": "good",
+      "metrics": {
+        "totalTests": 6,
+        "recentActivity": 6,
+        "successRate": 100,
+        "dataIntegrity": {
+          "encryption_tests.json": {
+            "valid": true,
+            "count": 6,
+            "latest": "2025-12-10T00:25:14.614Z"
+          },
+          "performance_results.json": {
+            "valid": true,
+            "count": 0,
+            "latest": null
+          },
+          "network_simulations.json": {
+            "valid": true,
+            "count": 0,
+            "latest": null
+          },
+          "reports.json": {
+            "valid": true,
+            "count": 0,
+            "latest": null
+          }
+        }
+      }
+    },
+    "keyInsights": [
+      {
+        "title": "Performance Leader",
+        "description": "AES-256-CBC shows the highest average throughput at 1000.00 KB/s",
+        "impact": "high"
+      }
+    ],
+    "nextSteps": [
+      {
+        "action": "Test untested protocols",
+        "protocols": [
+          "AES-192-CBC",
+          "DES-CBC",
+          "3DES-CBC",
+          "RSA-OAEP",
+          "RSA-PKCS1",
+          "ChaCha20-Poly1305"
+        ],
+        "priority": "medium"
+      },
+      {
+        "action": "Test with varied data sizes",
+        "suggestion": "Include tests with 1KB, 1MB, and 10MB data sizes",
+        "priority": "low"
+      },
+      {
+        "action": "Increase network simulation tests",
+        "suggestion": "Test under various latency, packet loss, and bandwidth conditions",
+        "priority": "medium"
+      },
+      {
+        "action": "Conduct security-focused tests",
+        "suggestion": "Test edge cases, error conditions, and vulnerability scenarios",
+        "priority": "high"
+      }
+    ],
+    "type": "summary",
+    "format": "json",
+    "id": "1765326462697d4sc2zpe4",
+    "createdAt": "2025-12-10T00:27:42.697Z"
+  },
+  {
+    "metadata": {
+      "title": "Encryption Protocol Performance Report",
+      "generatedAt": "2025-12-10T01:39:02.612Z",
+      "period": {
+        "start": "Beginning",
+        "end": "Now"
+      },
+      "totalTests": 3,
+      "protocolsAnalyzed": 2
+    },
+    "summary": {
+      "AES-256-CBC": {
+        "testCount": 2,
+        "avgTime": 0,
+        "minTime": 0,
+        "maxTime": 0,
+        "avgThroughput": 0,
+        "successRate": 100
+      },
+      "AES-192-CBC": {
+        "testCount": 1,
+        "avgTime": 0,
+        "minTime": 0,
+        "maxTime": 0,
+        "avgThroughput": 0,
+        "successRate": 100
+      }
+    },
+    "detailedAnalysis": {
+      "AES-256-CBC": [
+        {
+          "protocol": "AES-256-CBC",
+          "dataSize": 1024,
+          "iterations": 50,
+          "averageEncryptionTime": 0.177052,
+          "averageDecryptionTime": 0.132936,
+          "encryptionThroughput": 5783611.5943338685,
+          "decryptionThroughput": 7702954.805319853,
+          "totalThroughput": 6606707.3564137975,
+          "cpuUsage": {
+            "user": 0,
+            "system": 0,
+            "total": 0
+          },
+          "memoryUsage": {
+            "rss": 44569149.44,
+            "heapTotal": 13869056,
+            "heapUsed": 12897928.8
+          },
+          "timestamp": "2025-12-10T01:06:19.137Z",
+          "id": "1765328779140iddu4hjy8",
+          "createdAt": "2025-12-10T01:06:19.140Z"
+        },
+        {
+          "protocol": "AES-256-CBC",
+          "dataSize": 1024,
+          "iterations": 50,
+          "averageEncryptionTime": 0.270604,
+          "averageDecryptionTime": 0.20294200000000004,
+          "encryptionThroughput": 3784127.3595364443,
+          "decryptionThroughput": 5045776.625833982,
+          "totalThroughput": 4324817.441177837,
+          "cpuUsage": {
+            "user": 0.3,
+            "system": 0,
+            "total": 0.3
+          },
+          "memoryUsage": {
+            "rss": 50331238.4,
+            "heapTotal": 13549240.32,
+            "heapUsed": 12372729.92
+          },
+          "timestamp": "2025-12-10T01:36:00.834Z",
+          "id": "1765330560840xf9h8vl00",
+          "createdAt": "2025-12-10T01:36:00.840Z"
+        }
+      ],
+      "AES-192-CBC": [
+        {
+          "protocol": "AES-192-CBC",
+          "dataSize": 1024,
+          "iterations": 50,
+          "averageEncryptionTime": 0.20833200000000007,
+          "averageDecryptionTime": 0.10423199999999999,
+          "encryptionThroughput": 4915231.457481327,
+          "decryptionThroughput": 9824238.237777267,
+          "totalThroughput": 6552258.097541622,
+          "cpuUsage": {
+            "user": 0.64,
+            "system": 0,
+            "total": 0.64
+          },
+          "memoryUsage": {
+            "rss": 58937180.16,
+            "heapTotal": 29597696,
+            "heapUsed": 12405036.64
+          },
+          "timestamp": "2025-12-10T01:06:35.101Z",
+          "id": "1765328795115ej5l7aypd",
+          "createdAt": "2025-12-10T01:06:35.115Z"
+        }
+      ]
+    },
+    "recommendations": [
+      {
+        "category": "Performance",
+        "recommendation": "For maximum speed, use AES-192-CBC (avg: 0.00ms)",
+        "priority": "high"
+      },
+      {
+        "category": "Reliability",
+        "recommendation": "For highest reliability, use AES-192-CBC (100.0% success rate)",
+        "priority": "medium"
+      }
+    ],
+    "rawData": [
+      {
+        "protocol": "AES-256-CBC",
+        "dataSize": 1024,
+        "iterations": 50,
+        "averageEncryptionTime": 0.177052,
+        "averageDecryptionTime": 0.132936,
+        "encryptionThroughput": 5783611.5943338685,
+        "decryptionThroughput": 7702954.805319853,
+        "totalThroughput": 6606707.3564137975,
+        "cpuUsage": {
+          "user": 0,
+          "system": 0,
+          "total": 0
+        },
+        "memoryUsage": {
+          "rss": 44569149.44,
+          "heapTotal": 13869056,
+          "heapUsed": 12897928.8
+        },
+        "timestamp": "2025-12-10T01:06:19.137Z",
+        "id": "1765328779140iddu4hjy8",
+        "createdAt": "2025-12-10T01:06:19.140Z"
+      },
+      {
+        "protocol": "AES-192-CBC",
+        "dataSize": 1024,
+        "iterations": 50,
+        "averageEncryptionTime": 0.20833200000000007,
+        "averageDecryptionTime": 0.10423199999999999,
+        "encryptionThroughput": 4915231.457481327,
+        "decryptionThroughput": 9824238.237777267,
+        "totalThroughput": 6552258.097541622,
+        "cpuUsage": {
+          "user": 0.64,
+          "system": 0,
+          "total": 0.64
+        },
+        "memoryUsage": {
+          "rss": 58937180.16,
+          "heapTotal": 29597696,
+          "heapUsed": 12405036.64
+        },
+        "timestamp": "2025-12-10T01:06:35.101Z",
+        "id": "1765328795115ej5l7aypd",
+        "createdAt": "2025-12-10T01:06:35.115Z"
+      },
+      {
+        "protocol": "AES-256-CBC",
+        "dataSize": 1024,
+        "iterations": 50,
+        "averageEncryptionTime": 0.270604,
+        "averageDecryptionTime": 0.20294200000000004,
+        "encryptionThroughput": 3784127.3595364443,
+        "decryptionThroughput": 5045776.625833982,
+        "totalThroughput": 4324817.441177837,
+        "cpuUsage": {
+          "user": 0.3,
+          "system": 0,
+          "total": 0.3
+        },
+        "memoryUsage": {
+          "rss": 50331238.4,
+          "heapTotal": 13549240.32,
+          "heapUsed": 12372729.92
+        },
+        "timestamp": "2025-12-10T01:36:00.834Z",
+        "id": "1765330560840xf9h8vl00",
+        "createdAt": "2025-12-10T01:36:00.840Z"
+      }
+    ],
+    "type": "performance",
+    "format": "json",
+    "id": "1765330742614wpi2521tm",
+    "createdAt": "2025-12-10T01:39:02.615Z"
+  }
+]

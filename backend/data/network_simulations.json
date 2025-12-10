@@ -1,0 +1,34 @@
+[
+  {
+    "protocol": "TCP",
+    "dataSize": 1024,
+    "latency": 1,
+    "packetLoss": 0,
+    "bandwidth": 1000000000,
+    "encryptionEnabled": true,
+    "transmissionTime": 18,
+    "encryptionTime": 0,
+    "decryptionTime": 0,
+    "throughput": 56888.88888888888,
+    "success": true,
+    "timestamp": "2025-12-10T01:38:04.735Z",
+    "id": "1765330684745jyrj13vpo",
+    "createdAt": "2025-12-10T01:38:04.745Z"
+  },
+  {
+    "protocol": "TCP",
+    "dataSize": 1024,
+    "latency": 600,
+    "packetLoss": 10,
+    "bandwidth": 1000000,
+    "encryptionEnabled": true,
+    "transmissionTime": 641,
+    "encryptionTime": 5,
+    "decryptionTime": 1,
+    "throughput": 1597.5039001560062,
+    "success": true,
+    "timestamp": "2025-12-10T01:38:21.663Z",
+    "id": "176533070166999g8cxy7r",
+    "createdAt": "2025-12-10T01:38:21.669Z"
+  }
+]

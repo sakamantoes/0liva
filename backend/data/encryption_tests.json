@@ -1,0 +1,98 @@
+[
+  {
+    "protocol": "AES-256-GCM",
+    "dataSize": 1024,
+    "encryptionTime": 6,
+    "decryptionTime": 2,
+    "totalTime": 8,
+    "throughput": 128000,
+    "integrityVerified": true,
+    "timestamp": "2025-12-09T23:06:55.721Z",
+    "id": "1765321615731au0hnqfe3",
+    "createdAt": "2025-12-09T23:06:55.731Z"
+  },
+  {
+    "protocol": "AES-128-CBC",
+    "dataSize": 1024,
+    "encryptionTime": 7,
+    "decryptionTime": 3,
+    "totalTime": 10,
+    "throughput": 102400,
+    "integrityVerified": true,
+    "timestamp": "2025-12-09T23:07:41.609Z",
+    "id": "17653216616216oca9brop",
+    "createdAt": "2025-12-09T23:07:41.621Z"
+  },
+  {
+    "protocol": "AES-256-CBC",
+    "dataSize": 1024,
+    "encryptionTime": 1,
+    "decryptionTime": 0,
+    "totalTime": 1,
+    "throughput": 1024000,
+    "integrityVerified": true,
+    "timestamp": "2025-12-09T23:07:41.697Z",
+    "id": "1765321661741f6d5wr8nd",
+    "createdAt": "2025-12-09T23:07:41.741Z"
+  },
+  {
+    "protocol": "AES-128-GCM",
+    "dataSize": 1024,
+    "encryptionTime": 1,
+    "decryptionTime": 1,
+    "totalTime": 2,
+    "throughput": 512000,
+    "integrityVerified": true,
+    "timestamp": "2025-12-09T23:07:41.853Z",
+    "id": "1765321661856b0icebfpo",
+    "createdAt": "2025-12-09T23:07:41.856Z"
+  },
+  {
+    "protocol": "AES-256-GCM",
+    "dataSize": 1024,
+    "encryptionTime": 0,
+    "decryptionTime": 0,
+    "totalTime": 0,
+    "throughput": null,
+    "integrityVerified": true,
+    "timestamp": "2025-12-09T23:07:41.940Z",
+    "id": "1765321662004flna8f4dv",
+    "createdAt": "2025-12-09T23:07:42.004Z"
+  },
+  {
+    "protocol": "AES-256-GCM",
+    "dataSize": 1024,
+    "encryptionTime": 7,
+    "decryptionTime": 2,
+    "totalTime": 9,
+    "throughput": 113777.77777777777,
+    "integrityVerified": true,
+    "timestamp": "2025-12-10T00:25:14.614Z",
+    "id": "1765326314618fgx7gfvnt",
+    "createdAt": "2025-12-10T00:25:14.618Z"
+  },
+  {
+    "protocol": "AES-128-CBC",
+    "dataSize": 1024,
+    "encryptionTime": 1,
+    "decryptionTime": 1,
+    "totalTime": 2,
+    "throughput": 512000,
+    "integrityVerified": true,
+    "timestamp": "2025-12-10T01:28:06.365Z",
+    "id": "1765330086370fs7emcqpr",
+    "createdAt": "2025-12-10T01:28:06.370Z"
+  },
+  {
+    "protocol": "AES-256-GCM",
+    "dataSize": 1024,
+    "encryptionTime": 4,
+    "decryptionTime": 1,
+    "totalTime": 5,
+    "throughput": 204800,
+    "integrityVerified": true,
+    "timestamp": "2025-12-10T18:42:50.740Z",
+    "id": "17653921707431xy5lzdva",
+    "createdAt": "2025-12-10T18:42:50.743Z"
+  }
+]
